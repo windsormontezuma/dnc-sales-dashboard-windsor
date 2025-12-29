@@ -22,4 +22,25 @@ export const GlobalStyle = createGlobalStyle<{ theme?: Theme }>`
     .mb-2 {
     margin-bottom: ${pxToRem(32)};
     }
+
+    .skeleton-loading {
+     animation: skeletonLoading 2s infinite alternate;
+    }
+
+    @keyframes skeletonLoading {
+        from {
+            background-color: ${(props) => props.theme.appSkeletonFrom};
+        }
+        to {
+            background-color: ${(props) => props.theme.appSkeletonTo};
+        }
+    }
+
+    .skeleton-loading-mh1 {
+    min-height: ${pxToRem(175)};
+    }
+
+    .skeleton-loading-mh2 {
+    min-height: ${pxToRem(400)};
+    }
 `
